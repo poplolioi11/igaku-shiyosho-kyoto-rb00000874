@@ -2,13 +2,12 @@
   "title": "醫學至要抄（Igaku shiyōshō）京都大學附屬圖書館藏本 RB00000874",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24723257",
-  "version": "0.1.0",
+  "doi": "10.5281/zenodo.24733546",
+  "version": "0.1.1",
   "historical_author": null,
   "historical_editor": null,
   "publication_date": "2026-12-01",
   "source": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000874",
-  "iiif": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000874/manifest.json",
   "source_sha256": "317bc594aafcb9f7d98c14ab83ba6cfafe0e1de1ba1a9f25d0e3a2aa7efaf2e7",
   "coverage": {
     "frames": 116,
@@ -50083,7 +50082,7 @@
             {
               "id": "L09",
               "kind": "kana-body",
-              "text": "レナレトモ云鞭筋トモ云此鞭筋ノキハ大骨ニソウテ腎",
+              "text": "レナレトモ云軟筋トモ云此軟筋ノキハ大骨ニソウテ腎",
               "marks": [
                 {
                   "after": 6,
@@ -50104,9 +50103,9 @@
                 {
                   "after": 7,
                   "kind": "kana",
-                  "form": "ベン",
+                  "form": "ナン",
                   "position": "right",
-                  "certainty": "seen",
+                  "certainty": "uncertain",
                   "ink": "black"
                 },
                 {
@@ -50144,7 +50143,7 @@
                 {
                   "after": 13,
                   "kind": "kana",
-                  "form": "ベン",
+                  "form": "ナン",
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
@@ -50198,12 +50197,17 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": 7,
+                  "reason": "軟字旁訓近「ナン」，墨沾處細筆仍待核。"
+                }
+              ]
             },
             {
               "id": "L10",
               "kind": "kana-body",
-              "text": "經トヲルナリ大鐘ヲ付ルハ竪ハ鞭筋トノ通横ハ",
+              "text": "經トヲルナリ大鐘ヲ付ルハ竪ハ軟筋トノ通横ハ",
               "marks": [
                 {
                   "after": 1,
@@ -50264,9 +50268,9 @@
                 {
                   "after": 15,
                   "kind": "kana",
-                  "form": "ベン",
+                  "form": "ナン",
                   "position": "right",
-                  "certainty": "seen",
+                  "certainty": "uncertain",
                   "ink": "black"
                 },
                 {
@@ -50302,7 +50306,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": 15,
+                  "reason": "軟字旁訓近「ナン」，墨沾處細筆仍待核。"
+                }
+              ]
             },
             {
               "id": "L11",
@@ -50313,7 +50322,7 @@
             }
           ],
           "observations": [
-            "左第六欄題框太鐘，後文「大鐘」從原刊別用。灰淡處為透墨。"
+            "左第六欄題框太鐘，後文「大鐘」從原刊別用。灰淡處為透墨。第九、十欄反覆作軟筋，與下一幅小圖所標及再下一幅正文同字。"
           ]
         }
       ],
@@ -56132,7 +56141,7 @@
             }
           ],
           "observations": [
-            "左至右題框天赫形上部似天，正格常見大赫，暫從版面大赫立條並留觀察。右面題大赫、氣穴、四滿，以下同源轉錄。"
+            "右面框題「大赫」「氣穴」「四滿」。首字頂部與題框上邊相連，無明顯獨立首橫，沿用「大」。"
           ]
         },
         {
@@ -133439,5 +133448,6 @@
       ],
       "limitations": []
     }
-  ]
+  ],
+  "iiif": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000874/manifest.json"
 }

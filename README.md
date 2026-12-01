@@ -15,6 +15,6 @@ Igaku shiyōshō is an illustrated Edo-period medical manual printed in Kyoto in
 | [讀者須知](NOTES.md)、[方法](METHODS.md)、[權利](RIGHTS.md) | 掌握來源、讀法與覆核範圍 |
 | [引用](CITATION.cff)、[檔案完整性清單](SHA256SUMS) | 引用並核對固定版本 |
 
-整理者為曲宸宇（Chen-Yu Chu，ORCID 0009-0003-9738-6914）。固定封存為 [DOI 10.5281/zenodo.24723257](https://doi.org/10.5281/zenodo.24723257)。
+整理者為曲宸宇（Chen-Yu Chu，ORCID 0009-0003-9738-6914）。固定封存為 [DOI 10.5281/zenodo.24733546](https://doi.org/10.5281/zenodo.24733546)。
 
 [館方目錄](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000874) · [IIIF 1](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000874/manifest.json)
